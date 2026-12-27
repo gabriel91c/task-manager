@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+secrets.h
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.sqlite3
+Thumbs.db
+.DS_Store
