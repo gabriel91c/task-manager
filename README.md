@@ -1,22 +1,22 @@
 # Task Manager
 
-Am construit o aplicație desktop pentru sarcini și termene, cu calendar Tkinter și stocare în PostgreSQL.
+Manage tasks and deadlines in a Tkinter desktop calendar backed by PostgreSQL.
 
 <p align="center">
-  <img src="assets/calendar-si-lista-de-sarcini.png" alt="Interfață cu calendar și sarcini" width="720">
+  <img src="assets/calendar-si-lista-de-sarcini.png" alt="Calendar and task list" width="720">
 </p>
 
-## Configurare și utilizare
+## Setup and usage
 
-Fiecare sarcină are un ID propriu, astfel încât două titluri identice pot fi actualizate separat. Configurează `PGDATABASE`, `PGUSER`, `PGPASSWORD`, `PGHOST` și `PGPORT` pentru o bază PostgreSQL existentă. Tabelul `portfolio_tasks` se creează automat la prima rulare.
+Each task has a unique ID so identical titles can be edited independently. Set `PGDATABASE`, `PGUSER`, `PGPASSWORD`, `PGHOST` and `PGPORT` for an existing database. The app creates the `portfolio_tasks` table on first launch.
 
-Într-un mediu virtual Python 3.12, din directorul proiectului, rulează
+From the project directory, run these commands in a Python 3.12 virtual environment.
 
 ```sh
 python -m pip install -r requirements.txt
 python main.py
 ```
 
-## Verificare
+## Test status
 
-Inserare cu apostrof verificată cu interfața și conexiunea PostgreSQL simulate.
+An insert containing an apostrophe was checked with a simulated interface and PostgreSQL connection.
